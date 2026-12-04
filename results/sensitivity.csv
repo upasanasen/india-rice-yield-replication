@@ -1,0 +1,25 @@
+variant,model,experiment,R2,MAE,RMSE,train_rows,test_rows,districts
+"Main: all matched districts, monsoon-year pairing",CatBoost,Experiment 1,0.6606600592029899,0.39758189678111633,0.5343915843244743,7513,871,556
+"Main: all matched districts, monsoon-year pairing",CatBoost,Experiment 2,0.5119067324145863,0.5053529084355715,0.6409048070654391,7513,871,556
+"Main: all matched districts, monsoon-year pairing",Random Forest,Experiment 1,0.6540693193887923,0.4026404725907339,0.5395561672449086,7513,871,556
+"Main: all matched districts, monsoon-year pairing",Random Forest,Experiment 2,0.4040881644967721,0.5484473986684852,0.7081628268547556,7513,871,556
+"Main: all matched districts, monsoon-year pairing",LightGBM,Experiment 1,0.654894806117704,0.4087100250574255,0.538912017263466,7513,871,556
+"Main: all matched districts, monsoon-year pairing",LightGBM,Experiment 2,0.4350871859196066,0.5379074467881826,0.6894977183331061,7513,871,556
+"Main: all matched districts, monsoon-year pairing",XGBoost,Experiment 1,0.6400068176323603,0.4157015902165048,0.5504137294645458,7513,871,556
+"Main: all matched districts, monsoon-year pairing",XGBoost,Experiment 2,0.4943875879147771,0.5106580349411818,0.6523054148958796,7513,871,556
+"A: balanced panel, districts with all 20 years",CatBoost,Experiment 1,0.736347890233942,0.35183668998635226,0.4539782150238719,4788,532,266
+"A: balanced panel, districts with all 20 years",CatBoost,Experiment 2,0.6225263549114062,0.4362042918412134,0.5432036818380829,4788,532,266
+"A: balanced panel, districts with all 20 years",Random Forest,Experiment 1,0.7270189658993393,0.3551607683809626,0.4619400582524129,4788,532,266
+"A: balanced panel, districts with all 20 years",Random Forest,Experiment 2,0.4926821956045566,0.5015565308397161,0.6297373316059482,4788,532,266
+"A: balanced panel, districts with all 20 years",LightGBM,Experiment 1,0.7167509893096893,0.3656692258567776,0.47054762777866965,4788,532,266
+"A: balanced panel, districts with all 20 years",LightGBM,Experiment 2,0.580319928251025,0.4656451941405694,0.5727677558239922,4788,532,266
+"A: balanced panel, districts with all 20 years",XGBoost,Experiment 1,0.6908401812578235,0.3814914290678222,0.4915989079595544,4788,532,266
+"A: balanced panel, districts with all 20 years",XGBoost,Experiment 2,0.5642675256912378,0.47183594506941984,0.5836189052472335,4788,532,266
+B: climate of the following calendar year,CatBoost,Experiment 1,0.7166112981921335,0.379597906833677,0.4960612263980803,7254,432,516
+B: climate of the following calendar year,CatBoost,Experiment 2,0.5417899723443176,0.5029892347623851,0.6307776711700045,7254,432,516
+B: climate of the following calendar year,Random Forest,Experiment 1,0.7132626891048695,0.37624684247615625,0.4989834262529177,7254,432,516
+B: climate of the following calendar year,Random Forest,Experiment 2,0.4517660053738406,0.5243284049521005,0.6899648995929681,7254,432,516
+B: climate of the following calendar year,LightGBM,Experiment 1,0.7343016762370874,0.3661291361198113,0.4803285752483207,7254,432,516
+B: climate of the following calendar year,LightGBM,Experiment 2,0.5342011755432602,0.4921317041971018,0.6359796375265815,7254,432,516
+B: climate of the following calendar year,XGBoost,Experiment 1,0.6983166859095781,0.393509698600191,0.5118228395510629,7254,432,516
+B: climate of the following calendar year,XGBoost,Experiment 2,0.5278280126650663,0.48953907468822117,0.6403156635603252,7254,432,516

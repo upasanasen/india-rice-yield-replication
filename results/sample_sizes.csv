@@ -1,0 +1,9 @@
+,value
+train_rows,7513
+test_rows,871
+train_districts,553
+test_districts,441
+test_districts_not_in_training,3
+eo_features,49
+paper_train_rows,4606
+paper_test_rows,502

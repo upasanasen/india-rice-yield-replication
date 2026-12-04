@@ -1,0 +1,603 @@
+state_name,district_name,GID_2,gadm_state,gadm_district,score,method,accepted
+Andaman And Nicobar Islands,Nicobars,IND.1.1_1,AndamanandNicobar,NicobarIslands,100.0,manual rename,True
+Andaman And Nicobar Islands,North And Middle Andaman,IND.1.2_1,AndamanandNicobar,NorthandMiddleAndaman,100.0,exact,True
+Andaman And Nicobar Islands,South Andamans,IND.1.3_1,AndamanandNicobar,SouthAndaman,96.0,fuzzy,True
+Andhra Pradesh,Ananthapuramu,IND.2.1_1,AndhraPradesh,Anantapur,100.0,manual rename,True
+Andhra Pradesh,Chittoor,IND.2.2_1,AndhraPradesh,Chittoor,100.0,exact,True
+Andhra Pradesh,East Godavari,IND.2.3_1,AndhraPradesh,EastGodavari,100.0,exact,True
+Andhra Pradesh,Guntur,IND.2.4_1,AndhraPradesh,Guntur,100.0,exact,True
+Andhra Pradesh,Krishna,IND.2.5_1,AndhraPradesh,Krishna,100.0,exact,True
+Andhra Pradesh,Kurnool,IND.2.6_1,AndhraPradesh,Kurnool,100.0,exact,True
+Andhra Pradesh,Prakasam,IND.2.8_1,AndhraPradesh,Prakasam,100.0,exact,True
+Andhra Pradesh,Sri Potti Sriramulu Nellore,IND.2.7_1,AndhraPradesh,Nellore,100.0,manual rename,True
+Andhra Pradesh,Srikakulam,IND.2.9_1,AndhraPradesh,Srikakulam,100.0,exact,True
+Andhra Pradesh,Visakhapatnam,IND.2.10_1,AndhraPradesh,Visakhapatnam,100.0,exact,True
+Andhra Pradesh,Vizianagaram,IND.2.11_1,AndhraPradesh,Vizianagaram,100.0,exact,True
+Andhra Pradesh,West Godavari,IND.2.12_1,AndhraPradesh,WestGodavari,100.0,exact,True
+Andhra Pradesh,Y.S.R. Kadapa,IND.2.13_1,AndhraPradesh,Y.S.R.,100.0,manual rename,True
+Arunachal Pradesh,Anjaw,Z07.3.1_1,ArunachalPradesh,Anjaw,100.0,exact,True
+Arunachal Pradesh,Changlang,IND.3.2_1,ArunachalPradesh,Changlang,100.0,exact,True
+Arunachal Pradesh,Dibang Valley,Z07.3.3_1,ArunachalPradesh,DibangValley,100.0,exact,True
+Arunachal Pradesh,East Kameng,Z07.3.4_1,ArunachalPradesh,EastKameng,100.0,exact,True
+Arunachal Pradesh,East Siang,Z07.3.5_1,ArunachalPradesh,EastSiang,100.0,exact,True
+Arunachal Pradesh,Kamle,,,,53.3,fuzzy,False
+Arunachal Pradesh,Kra Daadi,,,,42.9,fuzzy,False
+Arunachal Pradesh,Kurung Kumey,Z07.3.6_1,ArunachalPradesh,KurungKumey,100.0,exact,True
+Arunachal Pradesh,Leparada,,,,40.0,fuzzy,False
+Arunachal Pradesh,Lohit,Z07.3.7_1,ArunachalPradesh,Lohit,100.0,exact,True
+Arunachal Pradesh,Longding,IND.3.8_1,ArunachalPradesh,Longding,100.0,exact,True
+Arunachal Pradesh,Lower Dibang Valley,Z07.3.9_1,ArunachalPradesh,LowerDibangValley,100.0,exact,True
+Arunachal Pradesh,Lower Siang,,,,73.7,fuzzy,False
+Arunachal Pradesh,Lower Subansiri,Z07.3.10_1,ArunachalPradesh,LowerSubansiri,100.0,exact,True
+Arunachal Pradesh,Namsai,IND.3.11_1,ArunachalPradesh,Namsai,100.0,exact,True
+Arunachal Pradesh,Pakke Kessang,,,,57.1,fuzzy,False
+Arunachal Pradesh,Papum Pare,Z07.3.12_1,ArunachalPradesh,PapumPare,100.0,exact,True
+Arunachal Pradesh,Shi Yomi,,,,33.3,fuzzy,False
+Arunachal Pradesh,Siang,,,,71.4,fuzzy,False
+Arunachal Pradesh,Tawang,Z07.3.13_1,ArunachalPradesh,Tawang,100.0,exact,True
+Arunachal Pradesh,Tirap,IND.3.14_1,ArunachalPradesh,Tirap,100.0,exact,True
+Arunachal Pradesh,Upper Siang,Z07.3.15_1,ArunachalPradesh,UpperSiang,100.0,exact,True
+Arunachal Pradesh,Upper Subansiri,Z07.3.16_1,ArunachalPradesh,UpperSubansiri,100.0,exact,True
+Arunachal Pradesh,West Kameng,Z07.3.17_1,ArunachalPradesh,WestKameng,100.0,exact,True
+Arunachal Pradesh,West Siang,Z07.3.18_1,ArunachalPradesh,WestSiang,100.0,exact,True
+Bihar,Araria,IND.5.1_1,Bihar,Araria,100.0,exact,True
+Bihar,Banka,IND.5.4_1,Bihar,Banka,100.0,exact,True
+Bihar,Begusarai,IND.5.5_1,Bihar,Begusarai,100.0,exact,True
+Bihar,Bhagalpur,IND.5.6_1,Bihar,Bhagalpur,100.0,exact,True
+Bihar,Bhojpur,IND.5.7_1,Bihar,Bhojpur,100.0,exact,True
+Bihar,Darbhanga,IND.5.9_1,Bihar,Darbhanga,100.0,exact,True
+Bihar,Gaya,IND.5.10_1,Bihar,Gaya,100.0,exact,True
+Bihar,Gopalganj,IND.5.11_1,Bihar,Gopalganj,100.0,exact,True
+Bihar,Jamui,IND.5.12_1,Bihar,Jamui,100.0,exact,True
+Bihar,Jehanabad,IND.5.13_1,Bihar,Jehanabad,100.0,exact,True
+Bihar,Katihar,IND.5.15_1,Bihar,Katihar,100.0,exact,True
+Bihar,Khagaria,IND.5.16_1,Bihar,Khagaria,100.0,exact,True
+Bihar,Kishanganj,IND.5.17_1,Bihar,Kishanganj,100.0,exact,True
+Bihar,Madhepura,IND.5.19_1,Bihar,Madhepura,100.0,exact,True
+Bihar,Madhubani,IND.5.20_1,Bihar,Madhubani,100.0,exact,True
+Bihar,Munger,IND.5.21_1,Bihar,Munger,100.0,exact,True
+Bihar,Muzaffarpur,IND.5.22_1,Bihar,Muzaffarpur,100.0,exact,True
+Bihar,Nawada,IND.5.24_1,Bihar,Nawada,100.0,exact,True
+Bihar,Pashchim Champaran,IND.5.25_1,Bihar,PashchimChamparan,100.0,exact,True
+Bihar,Patna,IND.5.26_1,Bihar,Patna,100.0,exact,True
+Bihar,Purbi Champaran,IND.5.27_1,Bihar,PurbaChamparan,92.9,fuzzy,True
+Bihar,Purnia,IND.5.28_1,Bihar,Purnia,100.0,exact,True
+Bihar,Rohtas,IND.5.29_1,Bihar,Rohtas,100.0,exact,True
+Bihar,Saharsa,IND.5.30_1,Bihar,Saharsa,100.0,exact,True
+Bihar,Samastipur,IND.5.31_1,Bihar,Samastipur,100.0,exact,True
+Bihar,Saran,IND.5.32_1,Bihar,Saran,100.0,exact,True
+Bihar,Sheohar,IND.5.34_1,Bihar,Sheohar,100.0,exact,True
+Bihar,Sitamarhi,IND.5.35_1,Bihar,Sitamarhi,100.0,exact,True
+Bihar,Siwan,IND.5.36_1,Bihar,Siwan,100.0,exact,True
+Bihar,Supaul,IND.5.37_1,Bihar,Supaul,100.0,exact,True
+Bihar,Vaishali,IND.5.38_1,Bihar,Vaishali,100.0,exact,True
+Chandigarh,Chandigarh,IND.6.1_1,Chandigarh,Chandigarh,100.0,exact,True
+Chhattisgarh,Balod,IND.7.2_1,Chhattisgarh,Balod,100.0,exact,True
+Chhattisgarh,Balodabazar-Bhatapara,IND.7.1_1,Chhattisgarh,BalodaBazar,100.0,manual rename,True
+Chhattisgarh,Balrampur-Ramanujganj,IND.7.3_1,Chhattisgarh,Balrampur,100.0,manual rename,True
+Chhattisgarh,Bastar,IND.7.4_1,Chhattisgarh,Bastar,100.0,exact,True
+Chhattisgarh,Bemetara,IND.7.5_1,Chhattisgarh,Bemetara,100.0,exact,True
+Chhattisgarh,Bijapur,IND.7.6_1,Chhattisgarh,Bijapur,100.0,exact,True
+Chhattisgarh,Bilaspur,IND.7.7_1,Chhattisgarh,Bilaspur,100.0,exact,True
+Chhattisgarh,Dakshin Bastar Dantewada,IND.7.8_1,Chhattisgarh,Dantewada,100.0,manual rename,True
+Chhattisgarh,Dhamtari,IND.7.9_1,Chhattisgarh,Dhamtari,100.0,exact,True
+Chhattisgarh,Durg,IND.7.10_1,Chhattisgarh,Durg,100.0,exact,True
+Chhattisgarh,Gariyaband,IND.7.11_1,Chhattisgarh,Gariaband,94.7,fuzzy,True
+Chhattisgarh,Gaurela-Pendra-Marwahi,,,,42.9,fuzzy,False
+Chhattisgarh,Janjgir-Champa,IND.7.12_1,Chhattisgarh,Janjgir-Champa,100.0,exact,True
+Chhattisgarh,Jashpur,IND.7.13_1,Chhattisgarh,Jashpur,100.0,exact,True
+Chhattisgarh,Kabeerdham,IND.7.14_1,Chhattisgarh,Kabeerdham,100.0,exact,True
+Chhattisgarh,Kondagaon,IND.7.15_1,Chhattisgarh,Kondagaon,100.0,exact,True
+Chhattisgarh,Korba,IND.7.16_1,Chhattisgarh,Korba,100.0,exact,True
+Chhattisgarh,Korea,IND.7.17_1,Chhattisgarh,Koriya,100.0,manual rename,True
+Chhattisgarh,Mahasamund,IND.7.18_1,Chhattisgarh,Mahasamund,100.0,exact,True
+Chhattisgarh,Mungeli,IND.7.19_1,Chhattisgarh,Mungeli,100.0,exact,True
+Chhattisgarh,Narayanpur,IND.7.20_1,Chhattisgarh,Narayanpur,100.0,exact,True
+Chhattisgarh,Raigarh,IND.7.21_1,Chhattisgarh,Raigarh,100.0,exact,True
+Chhattisgarh,Raipur,IND.7.22_1,Chhattisgarh,Raipur,100.0,exact,True
+Chhattisgarh,Rajnandgaon,IND.7.23_1,Chhattisgarh,Rajnandgaon,100.0,exact,True
+Chhattisgarh,Sukma,IND.7.24_1,Chhattisgarh,Sukma,100.0,exact,True
+Chhattisgarh,Surajpur,IND.7.25_1,Chhattisgarh,Surajpur,100.0,exact,True
+Chhattisgarh,Surguja,IND.7.26_1,Chhattisgarh,Surguja,100.0,exact,True
+Chhattisgarh,Uttar Bastar Kanker,IND.7.27_1,Chhattisgarh,UttarBastarKanker,100.0,exact,True
+Goa,North Goa,IND.10.1_1,Goa,NorthGoa,100.0,exact,True
+Goa,South Goa,IND.10.2_1,Goa,SouthGoa,100.0,exact,True
+Gujarat,Ahmedabad,IND.11.1_1,Gujarat,Ahmadabad,88.9,fuzzy,True
+Gujarat,Amreli,IND.11.2_1,Gujarat,Amreli,100.0,exact,True
+Gujarat,Anand,IND.11.3_1,Gujarat,Anand,100.0,exact,True
+Gujarat,Arvalli,IND.11.4_1,Gujarat,Aravalli,93.3,fuzzy,True
+Gujarat,Banas Kantha,IND.11.5_1,Gujarat,BanasKantha,100.0,exact,True
+Gujarat,Bharuch,IND.11.6_1,Gujarat,Bharuch,100.0,exact,True
+Gujarat,Bhavnagar,IND.11.7_1,Gujarat,Bhavnagar,100.0,exact,True
+Gujarat,Chhotaudepur,IND.11.9_1,Gujarat,ChhotaUdaipur,88.0,fuzzy,True
+Gujarat,Dahod,IND.11.10_1,Gujarat,Dahod,100.0,exact,True
+Gujarat,Dangs,IND.11.31_1,Gujarat,TheDangs,100.0,exact,True
+Gujarat,Gandhinagar,IND.11.12_1,Gujarat,Gandhinagar,100.0,exact,True
+Gujarat,Gir Somnath,IND.11.13_1,Gujarat,GirSomnath,100.0,exact,True
+Gujarat,Junagadh,IND.11.15_1,Gujarat,Junagadh,100.0,exact,True
+Gujarat,Kheda,IND.11.17_1,Gujarat,Kheda,100.0,exact,True
+Gujarat,Mahesana,IND.11.18_1,Gujarat,Mahesana,100.0,exact,True
+Gujarat,Mahisagar,IND.11.19_1,Gujarat,Mahisagar,100.0,exact,True
+Gujarat,Morbi,IND.11.20_1,Gujarat,Morbi,100.0,exact,True
+Gujarat,Narmada,IND.11.21_1,Gujarat,Narmada,100.0,exact,True
+Gujarat,Navsari,IND.11.22_1,Gujarat,Navsari,100.0,exact,True
+Gujarat,Panch Mahals,IND.11.23_1,Gujarat,PanchMahals,100.0,exact,True
+Gujarat,Sabar Kantha,IND.11.27_1,Gujarat,SabarKantha,100.0,exact,True
+Gujarat,Surat,IND.11.28_1,Gujarat,Surat,100.0,exact,True
+Gujarat,Surendranagar,IND.11.29_1,Gujarat,Surendranagar,100.0,exact,True
+Gujarat,Tapi,IND.11.30_1,Gujarat,Tapi,100.0,exact,True
+Gujarat,Vadodara,IND.11.32_1,Gujarat,Vadodara,100.0,exact,True
+Gujarat,Valsad,IND.11.33_1,Gujarat,Valsad,100.0,exact,True
+Haryana,Ambala,IND.12.1_1,Haryana,Ambala,100.0,exact,True
+Haryana,Bhiwani,IND.12.2_1,Haryana,Bhiwani,100.0,exact,True
+Haryana,Charkhi Dadri,,,,57.1,fuzzy,False
+Haryana,Faridabad,IND.12.3_1,Haryana,Faridabad,100.0,exact,True
+Haryana,Fatehabad,IND.12.4_1,Haryana,Fatehabad,100.0,exact,True
+Haryana,Gurugram,IND.12.5_1,Haryana,Gurgaon,100.0,manual rename,True
+Haryana,Hisar,IND.12.6_1,Haryana,Hisar,100.0,exact,True
+Haryana,Jhajjar,IND.12.7_1,Haryana,Jhajjar,100.0,exact,True
+Haryana,Jind,IND.12.8_1,Haryana,Jind,100.0,exact,True
+Haryana,Kaithal,IND.12.9_1,Haryana,Kaithal,100.0,exact,True
+Haryana,Karnal,IND.12.10_1,Haryana,Karnal,100.0,exact,True
+Haryana,Kurukshetra,IND.12.11_1,Haryana,Kurukshetra,100.0,exact,True
+Haryana,Nuh,IND.12.13_1,Haryana,Mewat,100.0,manual rename,True
+Haryana,Palwal,IND.12.14_1,Haryana,Palwal,100.0,exact,True
+Haryana,Panchkula,IND.12.15_1,Haryana,Panchkula,100.0,exact,True
+Haryana,Panipat,IND.12.16_1,Haryana,Panipat,100.0,exact,True
+Haryana,Rewari,IND.12.17_1,Haryana,Rewari,100.0,exact,True
+Haryana,Rohtak,IND.12.18_1,Haryana,Rohtak,100.0,exact,True
+Haryana,Sirsa,IND.12.19_1,Haryana,Sirsa,100.0,exact,True
+Haryana,Sonipat,IND.12.20_1,Haryana,Sonipat,100.0,exact,True
+Haryana,Yamunanagar,IND.12.21_1,Haryana,Yamunanagar,100.0,exact,True
+Himachal Pradesh,Bilaspur,IND.13.1_1,HimachalPradesh,Bilaspur,100.0,exact,True
+Himachal Pradesh,Chamba,IND.13.2_1,HimachalPradesh,Chamba,100.0,exact,True
+Himachal Pradesh,Hamirpur,IND.13.3_1,HimachalPradesh,Hamirpur,100.0,exact,True
+Himachal Pradesh,Kangra,IND.13.4_1,HimachalPradesh,Kangra,100.0,exact,True
+Himachal Pradesh,Kinnaur,Z09.13.5_1,HimachalPradesh,Kinnaur,100.0,exact,True
+Himachal Pradesh,Kullu,IND.13.6_1,HimachalPradesh,Kullu,100.0,exact,True
+Himachal Pradesh,Mandi,IND.13.8_1,HimachalPradesh,Mandi,100.0,exact,True
+Himachal Pradesh,Shimla,IND.13.9_1,HimachalPradesh,Shimla,100.0,exact,True
+Himachal Pradesh,Sirmaur,IND.13.10_1,HimachalPradesh,Sirmaur,100.0,exact,True
+Himachal Pradesh,Solan,IND.13.11_1,HimachalPradesh,Solan,100.0,exact,True
+Himachal Pradesh,Una,IND.13.12_1,HimachalPradesh,Una,100.0,exact,True
+Jammu And Kashmir,Anantnag,Z01.14.1_1,JammuandKashmir,Anantnag,100.0,exact,True
+Jammu And Kashmir,Bandipora,Z01.14.3_1,JammuandKashmir,Bandipore,88.9,fuzzy,True
+Jammu And Kashmir,Baramulla,Z01.14.4_1,JammuandKashmir,Baramulla,100.0,exact,True
+Jammu And Kashmir,Budgam,Z01.14.2_1,JammuandKashmir,Badgam,100.0,manual rename,True
+Jammu And Kashmir,Doda,Z01.14.5_1,JammuandKashmir,Doda,100.0,exact,True
+Jammu And Kashmir,Ganderbal,Z01.14.6_1,JammuandKashmir,Ganderbal,100.0,exact,True
+Jammu And Kashmir,Jammu,Z01.14.7_1,JammuandKashmir,Jammu,100.0,exact,True
+Jammu And Kashmir,Kathua,Z01.14.9_1,JammuandKashmir,Kathua,100.0,exact,True
+Jammu And Kashmir,Kishtwar,Z01.14.10_1,JammuandKashmir,Kishtwar,100.0,exact,True
+Jammu And Kashmir,Kulgam,Z01.14.11_1,JammuandKashmir,Kulgam,100.0,exact,True
+Jammu And Kashmir,Kupwara,Z01.14.12_1,JammuandKashmir,Kupwara,100.0,exact,True
+Jammu And Kashmir,Poonch,Z01.14.14_1,JammuandKashmir,Poonch,100.0,exact,True
+Jammu And Kashmir,Pulwama,Z01.14.15_1,JammuandKashmir,Pulwama,100.0,exact,True
+Jammu And Kashmir,Rajouri,Z01.14.16_1,JammuandKashmir,Rajouri,100.0,exact,True
+Jammu And Kashmir,Ramban,Z01.14.17_1,JammuandKashmir,Ramban,100.0,exact,True
+Jammu And Kashmir,Reasi,Z01.14.18_1,JammuandKashmir,Reasi,100.0,exact,True
+Jammu And Kashmir,Samba,Z01.14.19_1,JammuandKashmir,Samba,100.0,exact,True
+Jammu And Kashmir,Shopian,Z01.14.20_1,JammuandKashmir,Shupiyan,100.0,manual rename,True
+Jammu And Kashmir,Srinagar,Z01.14.21_1,JammuandKashmir,Srinagar,100.0,exact,True
+Jammu And Kashmir,Udhampur,Z01.14.22_1,JammuandKashmir,Udhampur,100.0,exact,True
+Jharkhand,Bokaro,IND.15.1_1,Jharkhand,Bokaro,100.0,exact,True
+Jharkhand,Chatra,IND.15.2_1,Jharkhand,Chatra,100.0,exact,True
+Jharkhand,Deoghar,IND.15.3_1,Jharkhand,Deoghar,100.0,exact,True
+Jharkhand,Dhanbad,IND.15.4_1,Jharkhand,Dhanbad,100.0,exact,True
+Jharkhand,Dumka,IND.15.5_1,Jharkhand,Dumka,100.0,exact,True
+Jharkhand,East Singhbum,IND.15.19_1,Jharkhand,PurbiSinghbhum,100.0,manual rename,True
+Jharkhand,Garhwa,IND.15.6_1,Jharkhand,Garhwa,100.0,exact,True
+Jharkhand,Giridih,IND.15.7_1,Jharkhand,Giridih,100.0,exact,True
+Jharkhand,Godda,IND.15.8_1,Jharkhand,Godda,100.0,exact,True
+Jharkhand,Gumla,IND.15.9_1,Jharkhand,Gumla,100.0,exact,True
+Jharkhand,Hazaribagh,IND.15.10_1,Jharkhand,Hazaribagh,100.0,exact,True
+Jharkhand,Jamtara,IND.15.11_1,Jharkhand,Jamtara,100.0,exact,True
+Jharkhand,Khunti,IND.15.12_1,Jharkhand,Khunti,100.0,exact,True
+Jharkhand,Koderma,IND.15.13_1,Jharkhand,Kodarma,85.7,fuzzy,True
+Jharkhand,Latehar,IND.15.14_1,Jharkhand,Latehar,100.0,exact,True
+Jharkhand,Lohardaga,IND.15.15_1,Jharkhand,Lohardaga,100.0,exact,True
+Jharkhand,Pakur,IND.15.16_1,Jharkhand,Pakur,100.0,exact,True
+Jharkhand,Palamu,IND.15.17_1,Jharkhand,Palamu,100.0,exact,True
+Jharkhand,Ramgarh,IND.15.20_1,Jharkhand,Ramgarh,100.0,exact,True
+Jharkhand,Ranchi,IND.15.21_1,Jharkhand,Ranchi,100.0,exact,True
+Jharkhand,Sahebganj,IND.15.22_1,Jharkhand,Sahibganj,88.9,fuzzy,True
+Jharkhand,Saraikela Kharsawan,IND.15.23_1,Jharkhand,Saraikela-kharsawan,100.0,exact,True
+Jharkhand,Simdega,IND.15.24_1,Jharkhand,Simdega,100.0,exact,True
+Jharkhand,West Singhbhum,IND.15.18_1,Jharkhand,PashchimiSinghbhum,100.0,manual rename,True
+Karnataka,Bagalkote,IND.16.1_1,Karnataka,Bagalkot,94.1,fuzzy,True
+Karnataka,Ballari,IND.16.5_1,Karnataka,Bellary,100.0,manual rename,True
+Karnataka,Belagavi,IND.16.4_1,Karnataka,Belgaum,100.0,manual rename,True
+Karnataka,Bengaluru Rural,IND.16.2_1,Karnataka,BangaloreRural,100.0,manual rename,True
+Karnataka,Bengaluru South,,,,54.5,fuzzy,False
+Karnataka,Bengaluru Urban,IND.16.3_1,Karnataka,Bangalore,100.0,manual rename,True
+Karnataka,Bidar,IND.16.6_1,Karnataka,Bidar,100.0,exact,True
+Karnataka,Chamarajanagar,IND.16.8_1,Karnataka,Chamrajnagar,92.3,fuzzy,True
+Karnataka,Chikkaballapura,IND.16.9_1,Karnataka,Chikballapura,92.9,fuzzy,True
+Karnataka,Chikkamagaluru,IND.16.10_1,Karnataka,Chikmagalur,88.0,fuzzy,True
+Karnataka,Chitradurga,IND.16.11_1,Karnataka,Chitradurga,100.0,exact,True
+Karnataka,Dakshina Kannada,IND.16.12_1,Karnataka,DakshinaKannada,100.0,exact,True
+Karnataka,Davanagere,IND.16.13_1,Karnataka,Davanagere,100.0,exact,True
+Karnataka,Dharwad,IND.16.14_1,Karnataka,Dharwad,100.0,exact,True
+Karnataka,Gadag,IND.16.15_1,Karnataka,Gadag,100.0,exact,True
+Karnataka,Hassan,IND.16.17_1,Karnataka,Hassan,100.0,exact,True
+Karnataka,Haveri,IND.16.18_1,Karnataka,Haveri,100.0,exact,True
+Karnataka,Kalaburagi,IND.16.16_1,Karnataka,Gulbarga,100.0,manual rename,True
+Karnataka,Kodagu,IND.16.19_1,Karnataka,Kodagu,100.0,exact,True
+Karnataka,Kolar,IND.16.20_1,Karnataka,Kolar,100.0,exact,True
+Karnataka,Koppal,IND.16.21_1,Karnataka,Koppal,100.0,exact,True
+Karnataka,Mandya,IND.16.22_1,Karnataka,Mandya,100.0,exact,True
+Karnataka,Mysuru,IND.16.23_1,Karnataka,Mysore,100.0,manual rename,True
+Karnataka,Raichur,IND.16.24_1,Karnataka,Raichur,100.0,exact,True
+Karnataka,Shivamogga,IND.16.26_1,Karnataka,Shimoga,100.0,manual rename,True
+Karnataka,Tumakuru,IND.16.27_1,Karnataka,Tumkur,85.7,fuzzy,True
+Karnataka,Udupi,IND.16.28_1,Karnataka,Udupi,100.0,exact,True
+Karnataka,Uttara Kannada,IND.16.29_1,Karnataka,UttaraKannada,100.0,exact,True
+Karnataka,Vijayapura,IND.16.7_1,Karnataka,Bijapur,100.0,manual rename,True
+Karnataka,Yadgir,IND.16.30_1,Karnataka,Yadgir,100.0,exact,True
+Madhya Pradesh,Agar-Malwa,IND.19.1_1,MadhyaPradesh,AgarMalwa,100.0,exact,True
+Madhya Pradesh,Alirajpur,IND.19.2_1,MadhyaPradesh,Alirajpur,100.0,exact,True
+Madhya Pradesh,Anuppur,IND.19.3_1,MadhyaPradesh,Anuppur,100.0,exact,True
+Madhya Pradesh,Ashoknagar,IND.19.4_1,MadhyaPradesh,Ashoknagar,100.0,exact,True
+Madhya Pradesh,Balaghat,IND.19.5_1,MadhyaPradesh,Balaghat,100.0,exact,True
+Madhya Pradesh,Barwani,IND.19.6_1,MadhyaPradesh,Barwani,100.0,exact,True
+Madhya Pradesh,Betul,IND.19.7_1,MadhyaPradesh,Betul,100.0,exact,True
+Madhya Pradesh,Bhind,IND.19.8_1,MadhyaPradesh,Bhind,100.0,exact,True
+Madhya Pradesh,Bhopal,IND.19.9_1,MadhyaPradesh,Bhopal,100.0,exact,True
+Madhya Pradesh,Burhanpur,IND.19.10_1,MadhyaPradesh,Burhanpur,100.0,exact,True
+Madhya Pradesh,Chhatarpur,IND.19.11_1,MadhyaPradesh,Chhatarpur,100.0,exact,True
+Madhya Pradesh,Chhindwara,IND.19.12_1,MadhyaPradesh,Chhindwara,100.0,exact,True
+Madhya Pradesh,Damoh,IND.19.13_1,MadhyaPradesh,Damoh,100.0,exact,True
+Madhya Pradesh,Datia,IND.19.14_1,MadhyaPradesh,Datia,100.0,exact,True
+Madhya Pradesh,Dewas,IND.19.15_1,MadhyaPradesh,Dewas,100.0,exact,True
+Madhya Pradesh,Dhar,IND.19.16_1,MadhyaPradesh,Dhar,100.0,exact,True
+Madhya Pradesh,Dindori,IND.19.17_1,MadhyaPradesh,Dindori,100.0,exact,True
+Madhya Pradesh,Guna,IND.19.19_1,MadhyaPradesh,Guna,100.0,exact,True
+Madhya Pradesh,Gwalior,IND.19.20_1,MadhyaPradesh,Gwalior,100.0,exact,True
+Madhya Pradesh,Harda,IND.19.21_1,MadhyaPradesh,Harda,100.0,exact,True
+Madhya Pradesh,Indore,IND.19.23_1,MadhyaPradesh,Indore,100.0,exact,True
+Madhya Pradesh,Jabalpur,IND.19.24_1,MadhyaPradesh,Jabalpur,100.0,exact,True
+Madhya Pradesh,Jhabua,IND.19.25_1,MadhyaPradesh,Jhabua,100.0,exact,True
+Madhya Pradesh,Katni,IND.19.26_1,MadhyaPradesh,Katni,100.0,exact,True
+Madhya Pradesh,Khandwa (East Nimar),IND.19.18_1,MadhyaPradesh,EastNimar,100.0,manual rename,True
+Madhya Pradesh,Khargone (West Nimar),IND.19.51_1,MadhyaPradesh,WestNimar,100.0,manual rename,True
+Madhya Pradesh,Mandla,IND.19.27_1,MadhyaPradesh,Mandla,100.0,exact,True
+Madhya Pradesh,Mandsaur,IND.19.28_1,MadhyaPradesh,Mandsaur,100.0,exact,True
+Madhya Pradesh,Morena,IND.19.29_1,MadhyaPradesh,Morena,100.0,exact,True
+Madhya Pradesh,Narmadapuram,IND.19.22_1,MadhyaPradesh,Hoshangabad,100.0,manual rename,True
+Madhya Pradesh,Narsimhapur,IND.19.30_1,MadhyaPradesh,Narsimhapur,100.0,exact,True
+Madhya Pradesh,Neemuch,IND.19.31_1,MadhyaPradesh,Neemuch,100.0,exact,True
+Madhya Pradesh,Niwari,,,,66.7,fuzzy,False
+Madhya Pradesh,Panna,IND.19.32_1,MadhyaPradesh,Panna,100.0,exact,True
+Madhya Pradesh,Raisen,IND.19.33_1,MadhyaPradesh,Raisen,100.0,exact,True
+Madhya Pradesh,Rajgarh,IND.19.34_1,MadhyaPradesh,Rajgarh,100.0,exact,True
+Madhya Pradesh,Ratlam,IND.19.35_1,MadhyaPradesh,Ratlam,100.0,exact,True
+Madhya Pradesh,Rewa,IND.19.36_1,MadhyaPradesh,Rewa,100.0,exact,True
+Madhya Pradesh,Sagar,IND.19.37_1,MadhyaPradesh,Sagar,100.0,exact,True
+Madhya Pradesh,Satna,IND.19.38_1,MadhyaPradesh,Satna,100.0,exact,True
+Madhya Pradesh,Sehore,IND.19.39_1,MadhyaPradesh,Sehore,100.0,exact,True
+Madhya Pradesh,Seoni,IND.19.40_1,MadhyaPradesh,Seoni,100.0,exact,True
+Madhya Pradesh,Shahdol,IND.19.41_1,MadhyaPradesh,Shahdol,100.0,exact,True
+Madhya Pradesh,Shajapur,IND.19.42_1,MadhyaPradesh,Shajapur,100.0,exact,True
+Madhya Pradesh,Sheopur,IND.19.43_1,MadhyaPradesh,Sheopur,100.0,exact,True
+Madhya Pradesh,Shivpuri,IND.19.44_1,MadhyaPradesh,Shivpuri,100.0,exact,True
+Madhya Pradesh,Sidhi,IND.19.45_1,MadhyaPradesh,Sidhi,100.0,exact,True
+Madhya Pradesh,Singrauli,IND.19.46_1,MadhyaPradesh,Singrauli,100.0,exact,True
+Madhya Pradesh,Tikamgarh,IND.19.47_1,MadhyaPradesh,Tikamgarh,100.0,exact,True
+Madhya Pradesh,Ujjain,IND.19.48_1,MadhyaPradesh,Ujjain,100.0,exact,True
+Madhya Pradesh,Umaria,IND.19.49_1,MadhyaPradesh,Umaria,100.0,exact,True
+Madhya Pradesh,Vidisha,IND.19.50_1,MadhyaPradesh,Vidisha,100.0,exact,True
+Maharashtra,Ahilyanagar,IND.20.1_1,Maharashtra,Ahmadnagar,100.0,manual rename,True
+Maharashtra,Amravati,IND.20.3_1,Maharashtra,Amravati,100.0,exact,True
+Maharashtra,Beed,IND.20.6_1,Maharashtra,Bid,100.0,exact,True
+Maharashtra,Bhandara,IND.20.5_1,Maharashtra,Bhandara,100.0,exact,True
+Maharashtra,Buldhana,IND.20.7_1,Maharashtra,Buldana,93.3,fuzzy,True
+Maharashtra,Chandrapur,IND.20.8_1,Maharashtra,Chandrapur,100.0,exact,True
+Maharashtra,Chhatrapati Sambhajinagar,IND.20.4_1,Maharashtra,Aurangabad,100.0,manual rename,True
+Maharashtra,Dharashiv,IND.20.23_1,Maharashtra,Osmanabad,100.0,manual rename,True
+Maharashtra,Dhule,IND.20.9_1,Maharashtra,Dhule,100.0,exact,True
+Maharashtra,Gadchiroli,IND.20.10_1,Maharashtra,Garhchiroli,85.7,fuzzy,True
+Maharashtra,Gondia,IND.20.11_1,Maharashtra,Gondiya,92.3,fuzzy,True
+Maharashtra,Hingoli,IND.20.12_1,Maharashtra,Hingoli,100.0,exact,True
+Maharashtra,Jalgaon,IND.20.13_1,Maharashtra,Jalgaon,100.0,exact,True
+Maharashtra,Jalna,IND.20.14_1,Maharashtra,Jalna,100.0,exact,True
+Maharashtra,Kolhapur,IND.20.15_1,Maharashtra,Kolhapur,100.0,exact,True
+Maharashtra,Latur,IND.20.16_1,Maharashtra,Latur,100.0,exact,True
+Maharashtra,Nagpur,IND.20.19_1,Maharashtra,Nagpur,100.0,exact,True
+Maharashtra,Nanded,IND.20.20_1,Maharashtra,Nanded,100.0,exact,True
+Maharashtra,Nandurbar,IND.20.21_1,Maharashtra,Nandurbar,100.0,exact,True
+Maharashtra,Nashik,IND.20.22_1,Maharashtra,Nashik,100.0,exact,True
+Maharashtra,Palghar,IND.20.24_1,Maharashtra,Palghar,100.0,exact,True
+Maharashtra,Parbhani,IND.20.25_1,Maharashtra,Parbhani,100.0,exact,True
+Maharashtra,Pune,IND.20.26_1,Maharashtra,Pune,100.0,exact,True
+Maharashtra,Raigad,IND.20.27_1,Maharashtra,Raigarh,100.0,manual rename,True
+Maharashtra,Ratnagiri,IND.20.28_1,Maharashtra,Ratnagiri,100.0,exact,True
+Maharashtra,Sangli,IND.20.29_1,Maharashtra,Sangli,100.0,exact,True
+Maharashtra,Satara,IND.20.30_1,Maharashtra,Satara,100.0,exact,True
+Maharashtra,Sindhudurg,IND.20.31_1,Maharashtra,Sindhudurg,100.0,exact,True
+Maharashtra,Solapur,IND.20.32_1,Maharashtra,Solapur,100.0,exact,True
+Maharashtra,Thane,IND.20.33_1,Maharashtra,Thane,100.0,exact,True
+Maharashtra,Wardha,IND.20.34_1,Maharashtra,Wardha,100.0,exact,True
+Maharashtra,Washim,IND.20.35_1,Maharashtra,Washim,100.0,exact,True
+Maharashtra,Yavatmal,IND.20.36_1,Maharashtra,Yavatmal,100.0,exact,True
+Manipur,Bishnupur,IND.21.1_1,Manipur,Bishnupur,100.0,exact,True
+Manipur,Chandel,IND.21.2_1,Manipur,Chandel,100.0,exact,True
+Manipur,Churachandpur,IND.21.3_1,Manipur,Churachandpur,100.0,exact,True
+Manipur,Imphal East,IND.21.4_1,Manipur,ImphalEast,100.0,exact,True
+Manipur,Imphal West,IND.21.5_1,Manipur,ImphalWest,100.0,exact,True
+Manipur,Senapati,IND.21.6_1,Manipur,Senapati,100.0,exact,True
+Manipur,Tamenglong,IND.21.7_1,Manipur,Tamenglong,100.0,exact,True
+Manipur,Thoubal,IND.21.8_1,Manipur,Thoubal,100.0,exact,True
+Manipur,Ukhrul,IND.21.9_1,Manipur,Ukhrul,100.0,exact,True
+Meghalaya,East Garo Hills,IND.22.1_1,Meghalaya,EastGaroHills,100.0,exact,True
+Meghalaya,East Jaintia Hills,IND.22.3_1,Meghalaya,JaintiaHills,85.7,fuzzy,True
+Meghalaya,East Khasi Hills,IND.22.2_1,Meghalaya,EastKhasiHills,100.0,exact,True
+Meghalaya,Ri Bhoi,IND.22.5_1,Meghalaya,RiBhoi,100.0,exact,True
+Meghalaya,South Garo Hills,IND.22.6_1,Meghalaya,SouthGaroHills,100.0,exact,True
+Meghalaya,West Garo Hills,IND.22.9_1,Meghalaya,WestGaroHills,100.0,exact,True
+Meghalaya,West Khasi Hills,IND.22.10_1,Meghalaya,WestKhasiHills,100.0,exact,True
+Mizoram,Aizawl,IND.23.1_1,Mizoram,Aizawl,100.0,exact,True
+Mizoram,Champhai,IND.23.2_1,Mizoram,Champhai,100.0,exact,True
+Mizoram,Hnahthial,,,,53.3,fuzzy,False
+Mizoram,Khawzawl,,,,71.4,fuzzy,False
+Mizoram,Kolasib,IND.23.3_1,Mizoram,Kolasib,100.0,exact,True
+Mizoram,Lawngtlai,IND.23.4_1,Mizoram,Lawangtlai,94.7,fuzzy,True
+Mizoram,Lunglei,IND.23.5_1,Mizoram,Lunglei,100.0,exact,True
+Mizoram,Mamit,IND.23.6_1,Mizoram,Mamit,100.0,exact,True
+Mizoram,Saitual,,,,66.7,fuzzy,False
+Mizoram,Serchhip,IND.23.8_1,Mizoram,Serchhip,100.0,exact,True
+Mizoram,Siaha,IND.23.7_1,Mizoram,Saiha,100.0,manual rename,True
+Nagaland,Dimapur,IND.24.1_1,Nagaland,Dimapur,100.0,exact,True
+Nagaland,Kiphire,IND.24.2_1,Nagaland,Kiphire,100.0,exact,True
+Nagaland,Kohima,IND.24.3_1,Nagaland,Kohima,100.0,exact,True
+Nagaland,Longleng,IND.24.4_1,Nagaland,Longleng,100.0,exact,True
+Nagaland,Mokokchung,IND.24.5_1,Nagaland,Mokokchung,100.0,exact,True
+Nagaland,Mon,IND.24.6_1,Nagaland,Mon,100.0,exact,True
+Nagaland,Peren,IND.24.7_1,Nagaland,Peren,100.0,exact,True
+Nagaland,Phek,IND.24.8_1,Nagaland,Phek,100.0,exact,True
+Nagaland,Tuensang,IND.24.9_1,Nagaland,Tuensang,100.0,exact,True
+Nagaland,Wokha,IND.24.10_1,Nagaland,Wokha,100.0,exact,True
+Nagaland,Zunheboto,IND.24.11_1,Nagaland,Zunheboto,100.0,exact,True
+Odisha,Angul,IND.26.1_1,Odisha,Anugul,90.9,fuzzy,True
+Odisha,Balangir,IND.26.2_1,Odisha,Balangir,100.0,exact,True
+Odisha,Balasore,IND.26.3_1,Odisha,Baleshwar,100.0,manual rename,True
+Odisha,Bargarh,IND.26.4_1,Odisha,Bargarh,100.0,exact,True
+Odisha,Bhadrak,IND.26.6_1,Odisha,Bhadrak,100.0,exact,True
+Odisha,Boudh,IND.26.5_1,Odisha,Bauda,100.0,manual rename,True
+Odisha,Cuttack,IND.26.7_1,Odisha,Cuttack,100.0,exact,True
+Odisha,Deogarh,IND.26.8_1,Odisha,Debagarh,100.0,manual rename,True
+Odisha,Dhenkanal,IND.26.9_1,Odisha,Dhenkanal,100.0,exact,True
+Odisha,Gajapati,IND.26.10_1,Odisha,Gajapati,100.0,exact,True
+Odisha,Ganjam,IND.26.11_1,Odisha,Ganjam,100.0,exact,True
+Odisha,Jagatsinghapur,IND.26.12_1,Odisha,Jagatsinghapur,100.0,exact,True
+Odisha,Jajpur,IND.26.13_1,Odisha,Jajapur,92.3,fuzzy,True
+Odisha,Jharsuguda,IND.26.14_1,Odisha,Jharsuguda,100.0,exact,True
+Odisha,Kalahandi,IND.26.15_1,Odisha,Kalahandi,100.0,exact,True
+Odisha,Kandhamal,IND.26.16_1,Odisha,Kandhamal,100.0,exact,True
+Odisha,Kendrapara,IND.26.17_1,Odisha,Kendrapara,100.0,exact,True
+Odisha,Keonjhar,IND.26.18_1,Odisha,Kendujhar,100.0,manual rename,True
+Odisha,Khordha,IND.26.19_1,Odisha,Khordha,100.0,exact,True
+Odisha,Koraput,IND.26.20_1,Odisha,Koraput,100.0,exact,True
+Odisha,Malkangiri,IND.26.21_1,Odisha,Malkangiri,100.0,exact,True
+Odisha,Mayurbhanj,IND.26.22_1,Odisha,Mayurbhanj,100.0,exact,True
+Odisha,Nabarangpur,IND.26.23_1,Odisha,Nabarangapur,95.7,fuzzy,True
+Odisha,Nayagarh,IND.26.24_1,Odisha,Nayagarh,100.0,exact,True
+Odisha,Nuapada,IND.26.25_1,Odisha,Nuapada,100.0,exact,True
+Odisha,Puri,IND.26.26_1,Odisha,Puri,100.0,exact,True
+Odisha,Rayagada,IND.26.27_1,Odisha,Rayagada,100.0,exact,True
+Odisha,Sambalpur,IND.26.28_1,Odisha,Sambalpur,100.0,exact,True
+Odisha,Sonepur,IND.26.29_1,Odisha,Subarnapur,100.0,manual rename,True
+Odisha,Sundargarh,IND.26.30_1,Odisha,Sundargarh,100.0,exact,True
+Puducherry,Karaikal,IND.27.1_1,Puducherry,Karaikal,100.0,exact,True
+Puducherry,Puducherry,IND.27.3_1,Puducherry,Puducherry,100.0,exact,True
+Punjab,Amritsar,IND.28.1_1,Punjab,Amritsar,100.0,exact,True
+Punjab,Barnala,IND.28.2_1,Punjab,Barnala,100.0,exact,True
+Punjab,Bathinda,IND.28.3_1,Punjab,Bathinda,100.0,exact,True
+Punjab,Faridkot,IND.28.4_1,Punjab,Faridkot,100.0,exact,True
+Punjab,Fatehgarh Sahib,IND.28.5_1,Punjab,FatehgarhSahib,100.0,exact,True
+Punjab,Fazilka,IND.28.6_1,Punjab,Fazilka,100.0,exact,True
+Punjab,Ferozepur,IND.28.7_1,Punjab,Firozpur,100.0,manual rename,True
+Punjab,Gurdaspur,IND.28.8_1,Punjab,Gurdaspur,100.0,exact,True
+Punjab,Hoshiarpur,IND.28.9_1,Punjab,Hoshiarpur,100.0,exact,True
+Punjab,Jalandhar,IND.28.10_1,Punjab,Jalandhar,100.0,exact,True
+Punjab,Kapurthala,IND.28.11_1,Punjab,Kapurthala,100.0,exact,True
+Punjab,Ludhiana,IND.28.12_1,Punjab,Ludhiana,100.0,exact,True
+Punjab,Mansa,IND.28.13_1,Punjab,Mansa,100.0,exact,True
+Punjab,Moga,IND.28.14_1,Punjab,Moga,100.0,exact,True
+Punjab,Pathankot,IND.28.16_1,Punjab,Pathankot,100.0,exact,True
+Punjab,Patiala,IND.28.17_1,Punjab,Patiala,100.0,exact,True
+Punjab,Rupnagar,IND.28.18_1,Punjab,Rupnagar,100.0,exact,True
+Punjab,S.A.S Nagar,IND.28.19_1,Punjab,SahibzadaAjitSinghNagar,100.0,manual rename,True
+Punjab,Sangrur,IND.28.20_1,Punjab,Sangrur,100.0,exact,True
+Punjab,Shahid Bhagat Singh Nagar,IND.28.21_1,Punjab,ShahidBhagatSinghNagar,100.0,exact,True
+Punjab,Sri Muktsar Sahib,IND.28.15_1,Punjab,Muktsar,100.0,manual rename,True
+Punjab,Tarn Taran,IND.28.22_1,Punjab,TarnTaran,100.0,exact,True
+Rajasthan,Ajmer,IND.29.1_1,Rajasthan,Ajmer,100.0,exact,True
+Rajasthan,Alwar,IND.29.2_1,Rajasthan,Alwar,100.0,exact,True
+Rajasthan,Banswara,IND.29.3_1,Rajasthan,Banswara,100.0,exact,True
+Rajasthan,Baran,IND.29.4_1,Rajasthan,Baran,100.0,exact,True
+Rajasthan,Bharatpur,IND.29.6_1,Rajasthan,Bharatpur,100.0,exact,True
+Rajasthan,Bhilwara,IND.29.7_1,Rajasthan,Bhilwara,100.0,exact,True
+Rajasthan,Bikaner,IND.29.8_1,Rajasthan,Bikaner,100.0,exact,True
+Rajasthan,Bundi,IND.29.9_1,Rajasthan,Bundi,100.0,exact,True
+Rajasthan,Chittorgarh,IND.29.10_1,Rajasthan,Chittaurgarh,87.0,fuzzy,True
+Rajasthan,Dausa,IND.29.12_1,Rajasthan,Dausa,100.0,exact,True
+Rajasthan,Dholpur,IND.29.13_1,Rajasthan,Dhaulpur,100.0,manual rename,True
+Rajasthan,Dungarpur,IND.29.14_1,Rajasthan,Dungarpur,100.0,exact,True
+Rajasthan,Ganganagar,IND.29.15_1,Rajasthan,Ganganagar,100.0,exact,True
+Rajasthan,Hanumangarh,IND.29.16_1,Rajasthan,Hanumangarh,100.0,exact,True
+Rajasthan,Jaipur,IND.29.17_1,Rajasthan,Jaipur,100.0,exact,True
+Rajasthan,Jhalawar,IND.29.20_1,Rajasthan,Jhalawar,100.0,exact,True
+Rajasthan,Karauli,IND.29.23_1,Rajasthan,Karauli,100.0,exact,True
+Rajasthan,Kota,IND.29.24_1,Rajasthan,Kota,100.0,exact,True
+Rajasthan,Nagaur,IND.29.25_1,Rajasthan,Nagaur,100.0,exact,True
+Rajasthan,Pratapgarh,IND.29.27_1,Rajasthan,Pratapgarh,100.0,exact,True
+Rajasthan,Rajsamand,IND.29.28_1,Rajasthan,Rajsamand,100.0,exact,True
+Rajasthan,Sawai Madhopur,IND.29.29_1,Rajasthan,SawaiMadhopur,100.0,exact,True
+Rajasthan,Sirohi,IND.29.31_1,Rajasthan,Sirohi,100.0,exact,True
+Rajasthan,Tonk,IND.29.32_1,Rajasthan,Tonk,100.0,exact,True
+Rajasthan,Udaipur,IND.29.33_1,Rajasthan,Udaipur,100.0,exact,True
+Sikkim,Gangtok,IND.30.1_1,Sikkim,EastSikkim,100.0,manual rename,True
+Sikkim,Gyalshing,IND.30.4_1,Sikkim,WestSikkim,100.0,manual rename,True
+Sikkim,Mangan,IND.30.2_1,Sikkim,NorthSikkim,100.0,manual rename,True
+Sikkim,Namchi,IND.30.3_1,Sikkim,SouthSikkim,100.0,manual rename,True
+Tamil Nadu,Ariyalur,IND.31.1_1,TamilNadu,Ariyalur,100.0,exact,True
+Tamil Nadu,Coimbatore,IND.31.3_1,TamilNadu,Coimbatore,100.0,exact,True
+Tamil Nadu,Cuddalore,IND.31.4_1,TamilNadu,Cuddalore,100.0,exact,True
+Tamil Nadu,Dharmapuri,IND.31.5_1,TamilNadu,Dharmapuri,100.0,exact,True
+Tamil Nadu,Dindigul,IND.31.6_1,TamilNadu,Dindigul,100.0,exact,True
+Tamil Nadu,Erode,IND.31.7_1,TamilNadu,Erode,100.0,exact,True
+Tamil Nadu,Kancheepuram,IND.31.8_1,TamilNadu,Kancheepuram,100.0,exact,True
+Tamil Nadu,Kanniyakumari,IND.31.9_1,TamilNadu,Kanniyakumari,100.0,exact,True
+Tamil Nadu,Karur,IND.31.10_1,TamilNadu,Karur,100.0,exact,True
+Tamil Nadu,Krishnagiri,IND.31.11_1,TamilNadu,Krishnagiri,100.0,exact,True
+Tamil Nadu,Madurai,IND.31.12_1,TamilNadu,Madurai,100.0,exact,True
+Tamil Nadu,Nagapattinam,IND.31.13_1,TamilNadu,Nagappattinam,96.0,fuzzy,True
+Tamil Nadu,Namakkal,IND.31.14_1,TamilNadu,Namakkal,100.0,exact,True
+Tamil Nadu,Perambalur,IND.31.15_1,TamilNadu,Perambalur,100.0,exact,True
+Tamil Nadu,Pudukkottai,IND.31.16_1,TamilNadu,Pudukkottai,100.0,exact,True
+Tamil Nadu,Ramanathapuram,IND.31.17_1,TamilNadu,Ramanathapuram,100.0,exact,True
+Tamil Nadu,Salem,IND.31.18_1,TamilNadu,Salem,100.0,exact,True
+Tamil Nadu,Sivaganga,IND.31.19_1,TamilNadu,Sivaganga,100.0,exact,True
+Tamil Nadu,Thanjavur,IND.31.20_1,TamilNadu,Thanjavur,100.0,exact,True
+Tamil Nadu,The Nilgiris,IND.31.21_1,TamilNadu,TheNilgiris,100.0,exact,True
+Tamil Nadu,Theni,IND.31.22_1,TamilNadu,Theni,100.0,exact,True
+Tamil Nadu,Thiruvallur,IND.31.23_1,TamilNadu,Thiruvallur,100.0,exact,True
+Tamil Nadu,Thiruvarur,IND.31.24_1,TamilNadu,Thiruvarur,100.0,exact,True
+Tamil Nadu,Thoothukkudi,IND.31.25_1,TamilNadu,Thoothukkudi,100.0,exact,True
+Tamil Nadu,Tiruchirappalli,IND.31.26_1,TamilNadu,Tiruchirappalli,100.0,exact,True
+Tamil Nadu,Tirunelveli,IND.31.27_1,TamilNadu,Tirunelveli,100.0,exact,True
+Tamil Nadu,Tiruppur,IND.31.28_1,TamilNadu,Tiruppur,100.0,exact,True
+Tamil Nadu,Tiruvannamalai,IND.31.29_1,TamilNadu,Tiruvannamalai,100.0,exact,True
+Tamil Nadu,Vellore,IND.31.30_1,TamilNadu,Vellore,100.0,exact,True
+Tamil Nadu,Viluppuram,IND.31.31_1,TamilNadu,Viluppuram,100.0,exact,True
+Tamil Nadu,Virudhunagar,IND.31.32_1,TamilNadu,Virudunagar,95.7,fuzzy,True
+Telangana,Adilabad,IND.32.1_1,Telangana,Adilabad,100.0,exact,True
+Telangana,Bhadradri Kothagudem,,,,42.9,fuzzy,False
+Telangana,Hanumakonda,,,,63.2,fuzzy,False
+Telangana,Jagitial,,,,50.0,fuzzy,False
+Telangana,Jangoan,,,,53.3,fuzzy,False
+Telangana,Jayashankar Bhupalapally,,,,35.3,fuzzy,False
+Telangana,Jogulamba Gadwal,,,,43.5,fuzzy,False
+Telangana,Kamareddy,,,,73.7,fuzzy,False
+Telangana,Karimnagar,IND.32.3_1,Telangana,Karimnagar,100.0,exact,True
+Telangana,Khammam,IND.32.4_1,Telangana,Khammam,100.0,exact,True
+Telangana,Kumuram Bheem Asifabad,,,,42.9,fuzzy,False
+Telangana,Mahabubabad,,,,72.7,fuzzy,False
+Telangana,Mahabubnagar,IND.32.5_1,Telangana,Mahbubnagar,95.7,fuzzy,True
+Telangana,Mancherial,,,,44.4,fuzzy,False
+Telangana,Medak,IND.32.6_1,Telangana,Medak,100.0,exact,True
+Telangana,Medchal Malkajgiri,,,,45.5,fuzzy,False
+Telangana,Mulugu,,,,35.3,fuzzy,False
+Telangana,Nagarkurnool,,,,45.5,fuzzy,False
+Telangana,Nalgonda,IND.32.7_1,Telangana,Nalgonda,100.0,exact,True
+Telangana,Narayanpet,,,,47.6,fuzzy,False
+Telangana,Nirmal,,,,53.3,fuzzy,False
+Telangana,Nizamabad,IND.32.8_1,Telangana,Nizamabad,100.0,exact,True
+Telangana,Peddapalli,,,,50.0,fuzzy,False
+Telangana,Rajanna Sircilla,,,,43.5,fuzzy,False
+Telangana,Ranga Reddy,IND.32.9_1,Telangana,RangaReddy,100.0,exact,True
+Telangana,Sangareddy,,,,90.0,fuzzy,False
+Telangana,Siddipet,,,,44.4,fuzzy,False
+Telangana,Suryapet,,,,44.4,fuzzy,False
+Telangana,Vikarabad,,,,66.7,fuzzy,False
+Telangana,Wanaparthy,,,,50.0,fuzzy,False
+Telangana,Warangal,IND.32.10_1,Telangana,Warangal,100.0,exact,True
+Telangana,Yadadri Bhuvanagiri,,,,50.0,fuzzy,False
+The Dadra And Nagar Haveli And Daman And Diu,Dadra And Nagar Haveli,IND.8.1_1,DadraandNagarHaveli,DadraandNagarHaveli,100.0,exact,True
+The Dadra And Nagar Haveli And Daman And Diu,Daman,IND.9.1_1,DamanandDiu,Daman,100.0,exact,True
+Tripura,Dhalai,IND.33.1_1,Tripura,Dhalai,100.0,exact,True
+Tripura,Gomati,IND.33.2_1,Tripura,Gomati,100.0,exact,True
+Tripura,Khowai,IND.33.3_1,Tripura,Khowai,100.0,exact,True
+Tripura,North Tripura,IND.33.4_1,Tripura,NorthTripura,100.0,exact,True
+Tripura,Sepahijala,IND.33.5_1,Tripura,Sipahijala,90.0,fuzzy,True
+Tripura,South Tripura,IND.33.6_1,Tripura,SouthTripura,100.0,exact,True
+Tripura,Unakoti,IND.33.7_1,Tripura,Unokoti,85.7,fuzzy,True
+Tripura,West Tripura,IND.33.8_1,Tripura,WestTripura,100.0,exact,True
+Uttar Pradesh,Agra,IND.34.1_1,UttarPradesh,Agra,100.0,exact,True
+Uttar Pradesh,Aligarh,IND.34.2_1,UttarPradesh,Aligarh,100.0,exact,True
+Uttar Pradesh,Ambedkar Nagar,IND.34.4_1,UttarPradesh,AmbedkarNagar,100.0,exact,True
+Uttar Pradesh,Amethi,IND.34.5_1,UttarPradesh,Amethi,100.0,exact,True
+Uttar Pradesh,Amroha,IND.34.6_1,UttarPradesh,Amroha,100.0,exact,True
+Uttar Pradesh,Auraiya,IND.34.7_1,UttarPradesh,Auraiya,100.0,exact,True
+Uttar Pradesh,Ayodhya,IND.34.25_1,UttarPradesh,Faizabad,100.0,manual rename,True
+Uttar Pradesh,Azamgarh,IND.34.8_1,UttarPradesh,Azamgarh,100.0,exact,True
+Uttar Pradesh,Baghpat,IND.34.9_1,UttarPradesh,Baghpat,100.0,exact,True
+Uttar Pradesh,Bahraich,IND.34.10_1,UttarPradesh,Bahraich,100.0,exact,True
+Uttar Pradesh,Ballia,IND.34.11_1,UttarPradesh,Ballia,100.0,exact,True
+Uttar Pradesh,Balrampur,IND.34.12_1,UttarPradesh,Balrampur,100.0,exact,True
+Uttar Pradesh,Banda,IND.34.13_1,UttarPradesh,Banda,100.0,exact,True
+Uttar Pradesh,Bara Banki,IND.34.14_1,UttarPradesh,Barabanki,100.0,exact,True
+Uttar Pradesh,Bareilly,IND.34.15_1,UttarPradesh,Bareilly,100.0,exact,True
+Uttar Pradesh,Basti,IND.34.16_1,UttarPradesh,Basti,100.0,exact,True
+Uttar Pradesh,Bhadohi,IND.34.66_1,UttarPradesh,SantRaviDasNagar,100.0,manual rename,True
+Uttar Pradesh,Bijnor,IND.34.17_1,UttarPradesh,Bijnor,100.0,exact,True
+Uttar Pradesh,Budaun,IND.34.18_1,UttarPradesh,Budaun,100.0,exact,True
+Uttar Pradesh,Bulandshahr,IND.34.19_1,UttarPradesh,Bulandshahr,100.0,exact,True
+Uttar Pradesh,Chandauli,IND.34.20_1,UttarPradesh,Chandauli,100.0,exact,True
+Uttar Pradesh,Chitrakoot,IND.34.21_1,UttarPradesh,Chitrakoot,100.0,exact,True
+Uttar Pradesh,Deoria,IND.34.22_1,UttarPradesh,Deoria,100.0,exact,True
+Uttar Pradesh,Etah,IND.34.23_1,UttarPradesh,Etah,100.0,exact,True
+Uttar Pradesh,Etawah,IND.34.24_1,UttarPradesh,Etawah,100.0,exact,True
+Uttar Pradesh,Farrukhabad,IND.34.26_1,UttarPradesh,Farrukhabad,100.0,exact,True
+Uttar Pradesh,Fatehpur,IND.34.27_1,UttarPradesh,Fatehpur,100.0,exact,True
+Uttar Pradesh,Firozabad,IND.34.28_1,UttarPradesh,Firozabad,100.0,exact,True
+Uttar Pradesh,Gautam Buddha Nagar,IND.34.29_1,UttarPradesh,GautamBuddhaNagar,100.0,exact,True
+Uttar Pradesh,Ghaziabad,IND.34.30_1,UttarPradesh,Ghaziabad,100.0,exact,True
+Uttar Pradesh,Ghazipur,IND.34.31_1,UttarPradesh,Ghazipur,100.0,exact,True
+Uttar Pradesh,Gonda,IND.34.32_1,UttarPradesh,Gonda,100.0,exact,True
+Uttar Pradesh,Gorakhpur,IND.34.33_1,UttarPradesh,Gorakhpur,100.0,exact,True
+Uttar Pradesh,Hamirpur,IND.34.34_1,UttarPradesh,Hamirpur,100.0,exact,True
+Uttar Pradesh,Hapur,IND.34.35_1,UttarPradesh,Hapur,100.0,exact,True
+Uttar Pradesh,Hardoi,IND.34.36_1,UttarPradesh,Hardoi,100.0,exact,True
+Uttar Pradesh,Hathras,IND.34.37_1,UttarPradesh,Hathras,100.0,exact,True
+Uttar Pradesh,Jalaun,IND.34.38_1,UttarPradesh,Jalaun,100.0,exact,True
+Uttar Pradesh,Jaunpur,IND.34.39_1,UttarPradesh,Jaunpur,100.0,exact,True
+Uttar Pradesh,Jhansi,IND.34.40_1,UttarPradesh,Jhansi,100.0,exact,True
+Uttar Pradesh,Kannauj,IND.34.41_1,UttarPradesh,Kannauj,100.0,exact,True
+Uttar Pradesh,Kanpur Dehat,IND.34.42_1,UttarPradesh,KanpurDehat,100.0,exact,True
+Uttar Pradesh,Kanpur Nagar,IND.34.43_1,UttarPradesh,KanpurNagar,100.0,exact,True
+Uttar Pradesh,Kasganj,IND.34.44_1,UttarPradesh,Kasganj,100.0,exact,True
+Uttar Pradesh,Kaushambi,IND.34.45_1,UttarPradesh,Kaushambi,100.0,exact,True
+Uttar Pradesh,Kheri,IND.34.47_1,UttarPradesh,LakhimpurKheri,100.0,exact,True
+Uttar Pradesh,Kushinagar,IND.34.46_1,UttarPradesh,Kushinagar,100.0,exact,True
+Uttar Pradesh,Lalitpur,IND.34.48_1,UttarPradesh,Lalitpur,100.0,exact,True
+Uttar Pradesh,Lucknow,IND.34.49_1,UttarPradesh,Lucknow,100.0,exact,True
+Uttar Pradesh,Mahoba,IND.34.51_1,UttarPradesh,Mahoba,100.0,exact,True
+Uttar Pradesh,Mahrajganj,IND.34.50_1,UttarPradesh,Maharajganj,95.2,fuzzy,True
+Uttar Pradesh,Mainpuri,IND.34.52_1,UttarPradesh,Mainpuri,100.0,exact,True
+Uttar Pradesh,Mathura,IND.34.53_1,UttarPradesh,Mathura,100.0,exact,True
+Uttar Pradesh,Mau,IND.34.54_1,UttarPradesh,Mau,100.0,exact,True
+Uttar Pradesh,Meerut,IND.34.55_1,UttarPradesh,Meerut,100.0,exact,True
+Uttar Pradesh,Mirzapur,IND.34.56_1,UttarPradesh,Mirzapur,100.0,exact,True
+Uttar Pradesh,Moradabad,IND.34.57_1,UttarPradesh,Moradabad,100.0,exact,True
+Uttar Pradesh,Muzaffarnagar,IND.34.58_1,UttarPradesh,Muzaffarnagar,100.0,exact,True
+Uttar Pradesh,Pilibhit,IND.34.59_1,UttarPradesh,Pilibhit,100.0,exact,True
+Uttar Pradesh,Pratapgarh,IND.34.60_1,UttarPradesh,Pratapgarh,100.0,exact,True
+Uttar Pradesh,Prayagraj,IND.34.3_1,UttarPradesh,Allahabad,100.0,manual rename,True
+Uttar Pradesh,Rae Bareli,IND.34.61_1,UttarPradesh,RaeBareli,100.0,exact,True
+Uttar Pradesh,Rampur,IND.34.62_1,UttarPradesh,Rampur,100.0,exact,True
+Uttar Pradesh,Saharanpur,IND.34.63_1,UttarPradesh,Saharanpur,100.0,exact,True
+Uttar Pradesh,Sambhal,IND.34.64_1,UttarPradesh,Sambhal,100.0,exact,True
+Uttar Pradesh,Sant Kabir Nagar,IND.34.65_1,UttarPradesh,SantKabirNagar,100.0,exact,True
+Uttar Pradesh,Shahjahanpur,IND.34.67_1,UttarPradesh,Shahjahanpur,100.0,exact,True
+Uttar Pradesh,Shamli,IND.34.68_1,UttarPradesh,Shamli,100.0,exact,True
+Uttar Pradesh,Shrawasti,IND.34.69_1,UttarPradesh,Shravasti,88.9,fuzzy,True
+Uttar Pradesh,Siddharthnagar,IND.34.70_1,UttarPradesh,SiddharthNagar,100.0,exact,True
+Uttar Pradesh,Sitapur,IND.34.71_1,UttarPradesh,Sitapur,100.0,exact,True
+Uttar Pradesh,Sonbhadra,IND.34.72_1,UttarPradesh,Sonbhadra,100.0,exact,True
+Uttar Pradesh,Sultanpur,IND.34.73_1,UttarPradesh,Sultanpur,100.0,exact,True
+Uttar Pradesh,Unnao,IND.34.74_1,UttarPradesh,Unnao,100.0,exact,True
+Uttar Pradesh,Varanasi,IND.34.75_1,UttarPradesh,Varanasi,100.0,exact,True
+Uttarakhand,Almora,IND.35.1_1,Uttarakhand,Almora,100.0,exact,True
+Uttarakhand,Bageshwar,IND.35.2_1,Uttarakhand,Bageshwar,100.0,exact,True
+Uttarakhand,Chamoli,Z05.35.3_1,Uttarakhand,Chamoli,100.0,exact,True
+Uttarakhand,Champawat,IND.35.4_1,Uttarakhand,Champawat,100.0,exact,True
+Uttarakhand,Dehradun,IND.35.5_1,Uttarakhand,Dehradun,100.0,exact,True
+Uttarakhand,Haridwar,IND.35.7_1,Uttarakhand,Hardwar,93.3,fuzzy,True
+Uttarakhand,Nainital,IND.35.8_1,Uttarakhand,Nainital,100.0,exact,True
+Uttarakhand,Pauri Garhwal,IND.35.6_1,Uttarakhand,Garhwal,100.0,manual rename,True
+Uttarakhand,Pithoragarh,Z05.35.9_1,Uttarakhand,Pithoragarh,100.0,exact,True
+Uttarakhand,Rudraprayag,IND.35.10_1,Uttarakhand,Rudraprayag,100.0,exact,True
+Uttarakhand,Tehri Garhwal,IND.35.11_1,Uttarakhand,TehriGarhwal,100.0,exact,True
+Uttarakhand,Udham Singh Nagar,IND.35.12_1,Uttarakhand,UdhamSinghNagar,100.0,exact,True
+Uttarakhand,Uttarkashi,Z09.35.13_1,Uttarakhand,Uttarkashi,100.0,exact,True

@@ -1,0 +1,13 @@
+,value
+rows_source,8734.0
+source_districts,602.0
+matched,565.0
+exact,487.0
+unmatched,37.0
+gadm_districts,565.0
+district_years,8557.0
+outliers,27.0
+mean,2.157
+sd,1.071
+train_rows,7645.0
+test_rows,885.0

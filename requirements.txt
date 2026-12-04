@@ -1,0 +1,15 @@
+pandas>=2.0
+numpy>=1.24
+xarray
+netCDF4
+geopandas
+rasterio
+rapidfuzz
+pystac-client
+planetary-computer
+scikit-learn>=1.4
+catboost
+lightgbm
+xgboost
+shap
+matplotlib

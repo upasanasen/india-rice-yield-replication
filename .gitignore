@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+data/processed/ndvi/
+catboost_info/
+data/district_match_review.csv
+data/district_match_table.csv
