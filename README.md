@@ -1,4 +1,4 @@
-# India district rice yield replication
+# BORLAUG — Benchmark Outcomes, Rice Land, Agroclimate & Unseen-district Generalisation
 
 ## Question
 
